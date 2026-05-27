@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Output Plot
+# (Optional: uncomment if you don't want to push the image itself, 
+# but usually it's nice to keep it in the repo as a demonstration!)
+# trajectory_plot.png
